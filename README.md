@@ -1,5 +1,18 @@
 # Competition Immo
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![GitHub last commit](https://img.shields.io/github/last-commit/davras5/competition-immo)](https://github.com/davras5/competition-immo/commits)
+[![Website](https://img.shields.io/website?url=https%3A%2F%2Fdavras5.github.io%2Fcompetition-immo%2F&label=demo)](https://davras5.github.io/competition-immo/)
+[![GitHub Pages](https://img.shields.io/badge/Deployed%20on-GitHub%20Pages-222?logo=github)](https://davras5.github.io/competition-immo/)
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Mapbox](https://img.shields.io/badge/Mapbox-000000?logo=mapbox&logoColor=white)
+
+[![WCAG 2.1 AA](https://img.shields.io/badge/WCAG%202.1-AA-green)](https://www.w3.org/WAI/WCAG21/quickref/)
+[![No Build Required](https://img.shields.io/badge/Build-None%20Required-success)](#getting-started)
+
 A professional dashboard application for managing and evaluating architecture competitions. Enables structured evaluation of building project variants across multiple frameworks.
 
 **Live Demo**: https://davras5.github.io/competition-immo/
